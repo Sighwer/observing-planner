@@ -4,7 +4,7 @@ An observing planner for visual astronomers: what is up tonight, how it will loo
 
 **[Download the latest version](../../releases/latest)**
 
-![Sky map](images/sky.png)
+![Sky map](sky.png)
 
 - Sky map, best time for each object and a plan for the night
 - Atlas of Messier, Caldwell and other objects with a sketch of the view through your telescope
@@ -13,9 +13,9 @@ An observing planner for visual astronomers: what is up tonight, how it will loo
 - Telescope control (experimental): Celestron, Sky-Watcher, LX200 and, on Windows, ASCOM mounts
 - English, Español, Русский, Українська, 简体中文
 
-![Object page](images/object.png)
-![Solar System in 3D](images/solar-system.png)
-![Milky Way in 3D](images/milky-way.png)
+![Object page](object.png)
+![Solar System in 3D](solar-system.png)
+![Milky Way in 3D](milky-way.png)
 
 ## Install
 
