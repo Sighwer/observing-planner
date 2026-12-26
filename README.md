@@ -8,9 +8,9 @@ An observing planner for visual astronomers: what is up tonight, how it will loo
 
 - Sky map, best time for each object and a plan for the night
 - Atlas of Messier, Caldwell and other objects with a sketch of the view through your telescope
-- Your own telescopes, eyepieces, reducers and Barlows
+- Telescope calculator: magnification, field of view and exit pupil for your own telescopes, eyepieces, reducers and Barlows
 - 3D Solar System with moons and rings, 3D Milky Way and nearby galaxies
-- Telescope control (experimental): Celestron, Sky-Watcher, LX200 and, on Windows, ASCOM mounts
+- Telescope control (experimental, [read this first](#telescope-control-read-this-first)): Celestron, Sky-Watcher, LX200 and, on Windows, ASCOM mounts
 - English, Español, Русский, Українська, 简体中文
 
 ![Object page](object.png)
@@ -25,6 +25,17 @@ An observing planner for visual astronomers: what is up tonight, how it will loo
 
 Your log and settings are stored only on your device.
 
+## Telescope control: read this first
+
+The program is still in development, and telescope control is experimental. The program only sends the target coordinates to the mount. It does not know the size of your tube, your tripod or your cables, so **it cannot stop the tube from hitting the mount or the tripod**.
+
+- Set the slew and meridian limits in your hand controller or driver.
+- Align the mount first. Check that the tube clears the tripod and leave some slack in the cables.
+- Stay next to the mount while it moves and keep a hand on the power switch. If the connection drops while the mount is moving, the stop command may not arrive.
+- Never point the telescope or its finder at or near the Sun without a certified full-aperture solar filter.
+
+You use telescope control at your own risk. Everything else, such as the sky map, the atlas and the calculator, works without a mount and moves nothing.
+
 ## Установка
 
 **Android 8 и новее.** Скачайте файл `.apk`, откройте его и разрешите установку из этого источника, когда спросит Android.
@@ -32,6 +43,17 @@ Your log and settings are stored only on your device.
 **Windows 10 или 11.** Скачайте архив `.zip`, распакуйте и запустите `Observing Planner.exe`. Windows может предупредить о неизвестном издателе: нажмите «Подробнее», затем «Выполнить в любом случае».
 
 Журнал и настройки хранятся только на вашем устройстве.
+
+## Управление телескопом: прочитайте до подключения
+
+Программа еще в разработке, а управление телескопом экспериментальное. Программа только передает монтировке координаты цели. Она не знает размеров вашей трубы, штатива и кабелей, поэтому **не может остановить трубу перед ударом о монтировку или штатив**.
+
+- Настройте ограничения наведения и меридиана в пульте или в драйвере.
+- Сначала выровняйте монтировку. Проверьте, что труба не задевает штатив, и оставьте запас кабелей.
+- Во время движения стойте рядом и держите руку у выключателя питания. Если связь пропадет, пока монтировка движется, команда «стоп» может не дойти.
+- Никогда не наводите телескоп или искатель на Солнце или рядом с ним без сертифицированного солнечного фильтра на объективе.
+
+Управлением телескопом вы пользуетесь на свой страх и риск. Карта неба, справочник и калькулятор работают без монтировки и ничего не двигают.
 
 ## Data and credits
 
